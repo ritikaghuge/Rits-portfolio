@@ -1,0 +1,199 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ritika | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-animation"></div>
+
+  <!-- HEADER -->
+  <header>
+    <h1 class="logo">Ritika.</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <h2>Hello, I'm</h2>
+      <h1>Ritika Ghuge</h1>
+
+      <h3>
+        <span id="typing"></span>
+      </h3>
+
+      <p>
+        Passionate web developer focused on creating futuristic and modern digital experiences with beautiful user interfaces.
+      </p>
+
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+
+    <div class="hero-image">
+      <div class="glow-circle"></div>
+      <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" alt="profile">
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section glass" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+      I am a creative frontend developer passionate about building responsive and visually attractive web applications.
+      I enjoy transforming ideas into interactive digital experiences using HTML, CSS and JavaScript.
+    </p>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <h3>HTML5</h3>
+      </div>
+
+      <div class="skill-card">
+        <h3>CSS3</h3>
+      </div>
+
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill-card">
+        <h3>Responsive Design</h3>
+      </div>
+
+      <div class="skill-card">
+        <h3>GitHub</h3>
+      </div>
+
+      <div class="skill-card">
+        <h3>UI/UX Design</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-container">
+
+      <!-- Glamify -->
+      <div class="project-card">
+
+        <div class="project-content">
+          <h3>Glamify - Online Salon</h3>
+
+          <p>
+            A modern online salon booking platform where users can explore beauty services, book appointments and manage schedules online.
+          </p>
+
+          <ul>
+            <li>Appointment Booking</li>
+            <li>Responsive Design</li>
+            <li>Modern UI</li>
+            <li>Service Catalog</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- Task Manager -->
+      <div class="project-card">
+
+        <div class="project-content">
+          <h3>Task Manager Application</h3>
+
+          <p>
+            A productivity-based web application for managing daily tasks with task completion tracking and local storage support.
+          </p>
+
+          <ul>
+            <li>Add/Delete Tasks</li>
+            <li>Task Completion</li>
+            <li>Local Storage</li>
+            <li>Dashboard UI</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section glass" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <textarea id="message" placeholder="Enter feedback"></textarea>
+
+      <button type="submit" class="btn">Submit Feedback</button>
+
+      <p id="successMessage"></p>
+
+    </form>
+
+  </section>
+
+  <!-- FEEDBACK DISPLAY -->
+  <section class="section">
+
+    <h2 class="section-title">Feedback Wall</h2>
+
+    <div id="feedbackContainer"></div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Ritika Ghuge | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
